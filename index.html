@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="Divino-VVV.ico">
+    <title>calculadora</title>
+</head>
+<body>
+<audio controls class="player" id="circo">
+<source src="Circo [Ub32DqyTk-c].mp3" type="audio/mpeg">
+</audio>
+
+<p class="music">Circo - Venere Vai Venus</p>
+
+<button class="buttonMusic" onclick="play()" type="button">começar</button>
+
+<button class="buttonMusic2" onclick="pause()" type="button">pausar</button>
+
+<div class="tudoporra">
+    <div class="texto"><p>Primeiro número</p>
+    <input id="n1" type="number">
+    <p>Segundo número</p>
+    <input id="n2" type="number"><br>
+    </div>
+    <div class="botao">
+    <button onclick="somar()">Somar</button>
+    <button onclick="subtrair()">Subtrair</button>
+    <button onclick="multiplicar()">Multiplicar</button>
+    <button onclick="dividir()">Dividir</button>
+    <br>
+    </div>
+   <p class="texto"> resultado é <span></span></p>
+    <script src="index.js"></script>
+</div>
+</body>
+</html>
